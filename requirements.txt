@@ -1,0 +1,16 @@
+# Core Web & Computer Vision
+Flask>=3.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# Deep Learning & Training
+torch>=2.0.0
+torchvision>=0.15.0
+onnxruntime>=1.16.0
+
+# Evaluation & Metrics Visualization
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+seaborn>=0.12.0

@@ -1,0 +1,32 @@
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large Dataset Files (Use python prepare_dataset.py to generate locally)
+dataset/raw/
+dataset/train/
+dataset/validation/
+dataset/test/
+
+# Local SQLite Runtime Database
+database/*.db
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
